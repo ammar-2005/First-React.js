@@ -1,0 +1,79 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.container{
+  max-width: 1220px;
+  margin: 0 auto;
+
+}
+body{
+  max-width: 1150px;
+  margin: 0 auto;
+}
+.home{
+  padding: 20px;
+  background-color: #f0f0f0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  border-radius: 10px;
+  margin-top: 20px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.home h1{
+  font-size: 4rem;
+  color: #0c30e2;
+}
+.home p{
+  font-size: 1rem;
+  color: #000;
+}
+.About{
+  padding: 20px;
+  background-color: #f0f0f0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  border-radius: 10px;
+  margin-top: 20px;
+  width: 100%;
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+.About h1{
+  font-size: 4rem;
+  color: #0c30e2;
+  margin-bottom: 10px;
+}
+.About p{
+  font-size: 1rem;
+  color: #000;
+}
+.Contact{
+  padding: 20px;
+  background-color: #f0f0f0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  border-radius: 10px;
+  margin-top: 20px;
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.Contact h1{
+  font-size: 4rem;
+  color: #0c30e2;
+}
+.Contact p{
+  font-size: 1rem;
+  color: #000;
+
+}
